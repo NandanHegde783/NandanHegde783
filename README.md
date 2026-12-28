@@ -90,8 +90,8 @@ Computer Science Engineering graduate (**Acharya Institute of Technology, Bangal
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=NandanHegde783&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Nandan's GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NandanHegde783&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NandanHegde783&theme=tokyonight" alt="Nandan's GitHub Stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NandanHegde783&theme=tokyonight" alt="Top Languages" />
 </div>
 
 <div align="center">
